@@ -1,0 +1,1 @@
+This was an effort to make finding and resurfacing notes on various languages easier
