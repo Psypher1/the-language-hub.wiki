@@ -1,1 +1,0 @@
-Below are steps on how you can contribute to The Language Hub
